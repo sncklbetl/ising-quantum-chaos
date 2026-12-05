@@ -1,6 +1,6 @@
 # Quantum chaos and eigenstate thermalization in the mixed-field Ising chain
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/REPO/blob/main/quspin_eth.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sncklbetl/ising-quantum-chaos/blob/main/quspin_eth.ipynb)
 
 An exact-diagonalization study of quantum chaos in a spin-1/2 Ising chain with transverse and longitudinal fields, using [QuSpin](https://quspin.github.io/QuSpin/). The notebook resolves the lattice symmetries, computes level-spacing statistics and eigenstate participation entropies, and compares both with random-matrix (GOE) predictions.
 
